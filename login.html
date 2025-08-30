@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - TinyTorque</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function loginUser(event) {
+      event.preventDefault();
+      alert("✅ Login successful! (Just for fun, no real login)");
+      window.location.href = "index.html";
+    }
+  </script>
+</head>
+<body>
+  <header class="fade-in">
+    <h1 class="logo">TinyTorque</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="form-section slide-in">
+    <h2>Login</h2>
+    <form onsubmit="loginUser(event)">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <footer class="fade-in">
+    <p>© 2025 TinyTorque</p>
+  </footer>
+</body>
+</html>
